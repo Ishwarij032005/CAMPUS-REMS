@@ -1,0 +1,7 @@
+project_id = "lpdjsejfokqjiuastzja"
+
+[functions.ai-summary]
+verify_jwt = true
+
+[functions.ai-chatbot]
+verify_jwt = true
